@@ -8,7 +8,7 @@ Find which customers of Company A to contact with a retention offer, and which o
 | File | What it is |
 |---|---|
 | `Churn_Retention_Proposal.pdf` | The report (8+ slides) |
-| `churn_analysis_executed.ipynb` | Notebook with all outputs and charts |
+| `main.ipynb` | Notebook with all outputs and charts |
 | `target_list_simple.csv` | Ranked list of the 24,715 customers to contact, with the recommended offer |
 | `figures/` | Charts used in the slides |
 
